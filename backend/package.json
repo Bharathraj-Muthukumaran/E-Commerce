@@ -7,9 +7,6 @@
     "start": "node server.js",
     "server": "nodemon server.js"
   },
-  "engines": {
-    "node": "18.x" 
-  },
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cloudinary": "^2.4.0",
